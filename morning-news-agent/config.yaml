@@ -1,0 +1,24 @@
+topics:
+  - label: "測位技術 / GNSS・RTK"
+    query: "GNSS RTK 測位技術 最新動向"
+    enabled: true
+
+  - label: "屋内測位 / WiFi RTT"
+    query: "indoor positioning WiFi RTT 2025"
+    enabled: true
+
+  - label: "3D空間インテリジェンス / デジタルツイン"
+    query: "3D Gaussian Splatting digital twin spatial intelligence"
+    enabled: true
+
+  - label: "秘密計算 / セキュアコンピューティング"
+    query: "秘密計算 準同型暗号 セキュアコンピューティング 最新"
+    enabled: true
+
+  - label: "AIエージェント / LLM"
+    query: "AI agent LLM 最新 2025"
+    enabled: true
+
+  - label: "宇宙産業 / JAXA"
+    query: "JAXA 宇宙産業 スタートアップ 最新ニュース"
+    enabled: false
